@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "installFiles": [
+    "lib/gemfile_helper.rb",
+    "Procfile",
+    "vendor/gems/**/*"
+  ]
+}
